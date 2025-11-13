@@ -1,16 +1,27 @@
-## Hi there 👋
+## Hi, I'm Colton Wilkerson
 
-<!--
-**C0ltonW/C0ltonW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Full Stack Developer** based in Lakeland, FL, currently focused on backend engineering, AI automation, and scalable dev environments. I enjoy building tools that simplify workflows and make development more intuitive.
 
-Here are some ideas to get you started:
+### What I'm Working On
+- AI Automation: Exploring [n8nfor intelligent workflows and integrations  
+- Modular Docker Environments: Building flexible stacks for PHP-based platforms like Magento using Python orchestration  
+- Ticket Sync Tools: FreshService ↔ JIRA integration with metadata syncing and extensible filtering logic  
+- Showcase Projects: Creating internal tools to demonstrate automation and backend capabilities  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Languages**: Python (primary), Bash, JavaScript, PHP  
+- **Frameworks**: Flask, FastAPI, .NET (basic)  
+- **DevOps**: Docker, WSL2, GitHub Actions  
+- **Tools**: n8n, VS Code, PyCharm, Jira, FreshService  
+
+### Learning & Certifications
+- [CS50's Introductionto Python – HarvardEDX Verified Certificate  
+- Currently diving deeper into AI engineering and automation pipelines  
+
+### Featured Projects
+- **Eugenius-Dockerv2**: Python-based Docker orchestrator for Magento with profile switching, CLI wrappers, and service discovery  
+- **FreshService-JIRA Sync**: A Python tool to sync tickets with metadata and update logic  
+- **Mage-OS Dev Stack**: Modular Docker setup supporting Mage-OS, Magento CE/EE, OpenSearch, and Redis  
+
+### Let's Connect
+- [LinkedIn](https://www.linkedin.com/in/n)*  
