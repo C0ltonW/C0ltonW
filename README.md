@@ -12,7 +12,7 @@ I typically work autonomously, and I am given a business goal, a blank code edit
 
 ### What I'm Working On
 - Jira-FreshService Syndication: Python based tool to sync from Jira Issues to FreshService
-- Eugenius-Dockerv1: Creating a modular Docker setup supporting Mage-OS, Magento CE/EE, OpenSearch, and Redis. Designed to be robust and scalable.
+- Eugenius-Dockerv1: Creating a modular Docker setup supporting Mage-OS, Magento CE/EE, OpenSearch, and Redis. Uses PHP and Python and designed to be robust and scalable.
 - AI Automation: Exploring [n8n](https://n8n.io/features/) for automating common tasks.
 - Showcase Projects: Building internal tools to demonstrate automation and backend capabilities.
 - Dev Environment Enhancements: Improving orchestration scripts and service discovery for PHP-based stacks.
