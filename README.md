@@ -7,10 +7,11 @@ I typically work autonomously, and I am given a business goal, a blank code edit
 ### What I've Done
 - **Product Category Syndication Tool**: Built a Python program that queries SQL databases to syndicate product categories and reflect them correctly across multiple Magento websites.
 - **Eugenius-Dockerv2**: A lightweight Python-based Docker alternative to the v1 orchestrator for Magento with profile switching, CLI wrappers, and service discovery.
-- **FreshService-JIRA Syndication**: Developed a Python tool to sync tickets between FreshService and JIRA, including metadata syncing and update logic.
+- **FreshService-Jira Syndication**: Developed a Python tool to sync tickets between FreshService and JIRA, including metadata syncing and update logic.
 - **Legacy Code Modernization**: Translated legacy C# .NET monolithic programs into modular, Pythonic, object-oriented applications.
 
 ### What I'm Working On
+- Jira-FreshService Syndication: Python based tool to sync from Jira Issues to FreshService
 - Eugenius-Dockerv1: Creating a modular Docker setup supporting Mage-OS, Magento CE/EE, OpenSearch, and Redis. Designed to be robust and scalable.
 - AI Automation: Exploring [n8n](https://n8n.io/features/) for automating common tasks.
 - Showcase Projects: Building internal tools to demonstrate automation and backend capabilities.
